@@ -1,0 +1,6 @@
+{
+  "name": "Aerial Guardian",
+  "description": "Multi-Object Tracking & Re-identification system matching UAV tactical aerial surveillance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
